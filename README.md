@@ -2,7 +2,7 @@
 
 Software de proyección para iglesias. Proyecte los cantos, la Biblia y los anuncios de su culto desde una sola pantalla, todo en español.
 
-## [⬇ Descargar la prueba gratis para Windows](https://github.com/cubanocatracho-coder/ProyectorAlaba/releases/latest/download/ProyectorAlaba-1.8.0-Windows.exe)
+## [⬇ Descargar gratis para Windows](https://github.com/cubanocatracho-coder/ProyectorAlaba/releases/latest/download/ProyectorAlaba-1.8.0-Windows.exe)
 
 Para Windows 10 y 11 de 64 bits. La descarga pesa unos 113 MB. Si está en el teléfono, abra esta página en la computadora donde lo va a instalar.
 
@@ -10,10 +10,11 @@ Para Windows 10 y 11 de 64 bits. La descarga pesa unos 113 MB. Si está en el te
 
 1. Abra el archivo que descargó, `ProyectorAlaba-1.8.0-Windows.exe`, y siga los pasos.
 2. Windows puede mostrar un aviso azul porque el programa es nuevo. Oprima **Más información** y después **Ejecutar de todas formas**.
-3. Úselo gratis durante 3 días con todas las funciones.
+3. Úselo 3 días con todas las funciones.
+4. Para seguir usándolo, pida su clave por WhatsApp al [+504 3153-3952](https://wa.me/50431533952). Envíe el código de su equipo, que aparece en la pantalla de activación. En el programa, la clave se llama **número serial**.
 
-## Precio
+## Es gratis para su iglesia
 
-**L 700, pago único.** Precio de lanzamiento hasta marzo 2027. Las iglesias de menos de 100 miembros tienen 20 % de descuento.
+Si desea apoyar este ministerio, puede hacerlo con una ofrenda voluntaria.
 
-Para activar el programa, o si lo necesita para Mac, escriba al WhatsApp [+504 3153-3952](https://wa.me/50431533952).
+Si lo necesita para Mac, escríbanos al mismo WhatsApp.
