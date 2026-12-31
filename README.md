@@ -2,7 +2,7 @@
 
 Software de proyección para iglesias. Proyecte los cantos, la Biblia y los anuncios de su culto desde una sola pantalla, todo en español.
 
-## [⬇ Descargar gratis para Windows](https://github.com/cubanocatracho-coder/ProyectorAlaba/releases/latest/download/ProyectorAlaba-1.8.0-Windows.exe)
+## [⬇ Descargar gratis para Windows](https://github.com/cubanocatracho-coder/ProyectorAlaba/releases/download/v1.8.0/ProyectorAlaba-1.8.0-Windows.exe)
 
 Para Windows 10 y 11 de 64 bits. La descarga pesa unos 113 MB. Si está en el teléfono, abra esta página en la computadora donde lo va a instalar.
 
